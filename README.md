@@ -1,7 +1,7 @@
 # C3Net
 PyTorch codes for "[C3Net: Confidence-Aware Joint Cloud Detection and Cloud Removal Framework for Satellite Videos]".
 
-Authors: Xianyu Jin, [Jiang He*](https://jianghe96.github.io/), [Qiangqiang Yuan*](https://www.sgg.whu.edu.cn/info/1425/2104.htm), Xin Su, Huanfeng Shen, and Liangpei Zhang<br>
+Authors: Xianyu Jin, [Jiang He*](https://jianghe96.github.io/), [Qiangqiang Yuan](https://www.sgg.whu.edu.cn/info/1425/2104.htm), [Xin Su](https://jszy.whu.edu.cn/xinsu_rs/zh_CN/index.htm), [Huanfeng Shen](https://sres.whu.edu.cn/info/3171/300331.htm), and [Liangpei Zhang](https://www.zhangliangpei.cn/)<br>
 Wuhan University and Technical University of Munich
 
 ### Abstract
@@ -15,6 +15,21 @@ We improved our previous work [VCDFormer](https://github.com/XyJin99/VCDFormer) 
 Please download our dataset in 
  * Baidu Netdisk [WHU-SVideo](https://pan.baidu.com/s/1z9vHvQX6ZcggRydDUV-WJQ) Code: CHds
  * Zenodo: Uploading...
+
+### Quantitative results
+Cloud Detection Comparison
+ ![image](/figures/quanti_vcd.png)
+
+ Cloud Removal Comparison
+ ![image](/figures/quanti_vcr.png)
+ 
+### Qualitative results
+Cloud Detection Comparison
+ ![image](/figures/vcd.png)
+
+ Cloud Removal Comparison
+ ![image](/figures/vcr.png)
+#### More details can be found in our paper!
 
 ## Contact
 If you have any questions or suggestions, feel free to contact me. 😊  
