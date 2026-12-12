@@ -1,0 +1,21 @@
+{
+    "gpu_devices": "1",
+    "seed": 1234,
+    "name": "real_exp(C3Net)_l3r5",
+    "modelpath": "experiments/C3Net.pth",
+    "test_data_loader": {
+        "path": "/ssd2/WHU-SVideo/realtest",
+        "filepath": "/ssd2/WHU-SVideo/realtest/realtest.json",
+        "mode": "realtest",
+        "w": 320,
+        "h": 320,
+        "neighbor_stride": 3,
+        "num_ref": 5,
+        "ref_type": "uniform",
+        "save_results" : 1,
+        "overlap": 0
+    },
+    "model": {
+        "net": "C3Net"
+    }
+}

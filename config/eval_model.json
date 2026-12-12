@@ -1,0 +1,22 @@
+{
+    "gpu_devices": "1",
+    "seed": 1234,
+    "name": "eval_exp(C3Ne)_l3r5",
+    "modelpath": "experiments/C3Net.pth",
+    "test_data_loader": {
+        "path": "/ssd2/WHU-SVideo/Eval",
+        "filepath": "/ssd2/WHU-SVideo/Eval/eval.json",
+        "mode": "eval",
+        "w": 320,
+        "h": 320,
+        "neighbor_stride": 3,
+        "num_ref": 5,
+        "ref_type": "uniform",
+        "save_results" : 1,
+        "overlap": 0,
+        "mask_type": "refine"
+    },
+    "model": {
+        "net": "C3Net"
+    }
+}
